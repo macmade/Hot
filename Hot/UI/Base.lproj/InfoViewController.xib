@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="21507" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25509" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
     <dependencies>
         <deployment identifier="macosx"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="21507"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25509"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -16,13 +16,13 @@
         <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
         <customObject id="-3" userLabel="Application" customClass="NSObject"/>
         <customView translatesAutoresizingMaskIntoConstraints="NO" id="c22-O7-iKe">
-            <rect key="frame" x="0.0" y="0.0" width="217" height="225"/>
+            <rect key="frame" x="0.0" y="0.0" width="217" height="249"/>
             <subviews>
                 <stackView distribution="fill" orientation="vertical" alignment="leading" horizontalStackHuggingPriority="249.99998474121094" verticalStackHuggingPriority="249.99998474121094" detachesHiddenViews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9GX-0h-uwG">
-                    <rect key="frame" x="20" y="0.0" width="177" height="220"/>
+                    <rect key="frame" x="20" y="0.0" width="177" height="244"/>
                     <subviews>
                         <customView translatesAutoresizingMaskIntoConstraints="NO" id="8Gt-35-5Ho">
-                            <rect key="frame" x="0.0" y="204" width="177" height="16"/>
+                            <rect key="frame" x="0.0" y="228" width="177" height="16"/>
                             <subviews>
                                 <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="akm-E3-Tgs">
                                     <rect key="frame" x="0.0" y="0.0" width="16" height="16"/>
@@ -32,7 +32,7 @@
                                     </constraints>
                                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyUpOrDown" image="SchedulerTemplate" id="HPO-3a-6jH"/>
                                 </imageView>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="LfA-Za-reQ">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="LfA-Za-reQ">
                                     <rect key="frame" x="22" y="0.0" width="103" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Scheduler Limit:" id="aeL-bO-tdr">
                                         <font key="font" metaFont="system"/>
@@ -40,7 +40,7 @@
                                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                     </textFieldCell>
                                 </textField>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="tpM-1X-1g1">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="tpM-1X-1g1">
                                     <rect key="frame" x="142" y="0.0" width="37" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Label" id="9cS-Rm-0wu">
                                         <font key="font" metaFont="system"/>
@@ -71,7 +71,7 @@
                             </connections>
                         </customView>
                         <customView translatesAutoresizingMaskIntoConstraints="NO" id="0nY-ns-CoD">
-                            <rect key="frame" x="0.0" y="180" width="177" height="16"/>
+                            <rect key="frame" x="0.0" y="204" width="177" height="16"/>
                             <subviews>
                                 <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="m7e-nq-HAY">
                                     <rect key="frame" x="0.0" y="0.0" width="16" height="16"/>
@@ -81,7 +81,7 @@
                                     </constraints>
                                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyUpOrDown" image="CPUTemplate" id="xtV-gC-vYB"/>
                                 </imageView>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Goc-sB-mOu">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Goc-sB-mOu">
                                     <rect key="frame" x="22" y="0.0" width="99" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Available CPUs:" id="SqU-Kv-MX4">
                                         <font key="font" metaFont="system"/>
@@ -89,7 +89,7 @@
                                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                     </textFieldCell>
                                 </textField>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="z8e-Wv-l6r">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="z8e-Wv-l6r">
                                     <rect key="frame" x="142" y="0.0" width="37" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Label" id="Rif-OE-k0M">
                                         <font key="font" metaFont="system"/>
@@ -120,7 +120,7 @@
                             </connections>
                         </customView>
                         <customView translatesAutoresizingMaskIntoConstraints="NO" id="hoW-7N-EgX">
-                            <rect key="frame" x="0.0" y="156" width="177" height="16"/>
+                            <rect key="frame" x="0.0" y="180" width="177" height="16"/>
                             <subviews>
                                 <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="lMd-EU-MeV">
                                     <rect key="frame" x="0.0" y="0.0" width="16" height="16"/>
@@ -130,7 +130,7 @@
                                     </constraints>
                                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyUpOrDown" image="SpeedTemplate" id="J1z-7g-nHg"/>
                                 </imageView>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="3gA-5e-2Pp">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="3gA-5e-2Pp">
                                     <rect key="frame" x="22" y="0.0" width="80" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Speed Limit:" id="svM-S5-r5Y">
                                         <font key="font" metaFont="system"/>
@@ -138,7 +138,7 @@
                                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                     </textFieldCell>
                                 </textField>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Dsx-Mt-uTL">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Dsx-Mt-uTL">
                                     <rect key="frame" x="142" y="0.0" width="37" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Label" id="Dgb-Fv-xq8">
                                         <font key="font" metaFont="system"/>
@@ -169,7 +169,7 @@
                             </connections>
                         </customView>
                         <customView translatesAutoresizingMaskIntoConstraints="NO" id="EZc-c0-cip">
-                            <rect key="frame" x="0.0" y="132" width="177" height="16"/>
+                            <rect key="frame" x="0.0" y="156" width="177" height="16"/>
                             <subviews>
                                 <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="dLg-xH-BAs">
                                     <rect key="frame" x="0.0" y="0.0" width="16" height="16"/>
@@ -179,7 +179,7 @@
                                     </constraints>
                                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyUpOrDown" image="PressureTemplate" id="AfK-fl-oW3"/>
                                 </imageView>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="okO-0n-FNv">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="okO-0n-FNv">
                                     <rect key="frame" x="22" y="0.0" width="115" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Thermal Pressure:" id="dEb-s7-1di">
                                         <font key="font" metaFont="system"/>
@@ -187,7 +187,7 @@
                                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                     </textFieldCell>
                                 </textField>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Kbo-4e-30G">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Kbo-4e-30G">
                                     <rect key="frame" x="142" y="0.0" width="37" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Label" id="dE3-c3-WOW">
                                         <font key="font" metaFont="system"/>
@@ -222,7 +222,7 @@
                             </connections>
                         </customView>
                         <customView translatesAutoresizingMaskIntoConstraints="NO" id="9NI-ca-EZ2">
-                            <rect key="frame" x="0.0" y="108" width="177" height="16"/>
+                            <rect key="frame" x="0.0" y="132" width="177" height="16"/>
                             <subviews>
                                 <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Pkt-sq-9yP">
                                     <rect key="frame" x="0.0" y="0.0" width="16" height="16"/>
@@ -232,7 +232,7 @@
                                     </constraints>
                                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyUpOrDown" image="TemperatureTemplate" id="Uka-aH-8is"/>
                                 </imageView>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="7Wl-A7-fA8">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="7Wl-A7-fA8">
                                     <rect key="frame" x="22" y="0.0" width="85" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Temperature:" id="2yb-dD-TBv">
                                         <font key="font" metaFont="system"/>
@@ -240,7 +240,7 @@
                                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                     </textFieldCell>
                                 </textField>
-                                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Scc-sA-Khp">
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Scc-sA-Khp">
                                     <rect key="frame" x="142" y="0.0" width="37" height="16"/>
                                     <textFieldCell key="cell" lineBreakMode="clipping" title="Label" id="4IK-DK-iOD">
                                         <font key="font" metaFont="system"/>
@@ -267,6 +267,52 @@
                                 <constraint firstItem="7Wl-A7-fA8" firstAttribute="leading" secondItem="Pkt-sq-9yP" secondAttribute="trailing" constant="8" symbolic="YES" id="tqr-Yj-DRl"/>
                             </constraints>
                         </customView>
+                        <customView translatesAutoresizingMaskIntoConstraints="NO" id="DOX-Jh-ggb">
+                            <rect key="frame" x="0.0" y="108" width="177" height="16"/>
+                            <subviews>
+                                <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="99a-Wf-nax">
+                                    <rect key="frame" x="0.0" y="0.0" width="16" height="16"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="16" id="Djf-rA-xOC"/>
+                                        <constraint firstAttribute="width" constant="16" id="z5K-95-Eb3"/>
+                                    </constraints>
+                                    <imageCell key="cell" refusesFirstResponder="YES" alignment="left" animates="YES" imageScaling="proportionallyUpOrDown" image="pAccTemplate" id="23W-if-CUM"/>
+                                </imageView>
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="6bf-Rg-I63">
+                                    <rect key="frame" x="22" y="0.0" width="46" height="16"/>
+                                    <textFieldCell key="cell" lineBreakMode="clipping" title="Power:" id="Xpx-ko-l3v">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="secondaryLabelColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="LZJ-ta-gci">
+                                    <rect key="frame" x="142" y="0.0" width="37" height="16"/>
+                                    <textFieldCell key="cell" lineBreakMode="clipping" title="Label" id="TDu-6d-Nao">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="-2" name="value" keyPath="self.watts" id="S2G-v4-Fak">
+                                            <dictionary key="options">
+                                                <string key="NSValueTransformerName">WattsToString</string>
+                                            </dictionary>
+                                        </binding>
+                                    </connections>
+                                </textField>
+                            </subviews>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="99a-Wf-nax" secondAttribute="bottom" id="EIp-rc-Jlr"/>
+                                <constraint firstItem="LZJ-ta-gci" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="6bf-Rg-I63" secondAttribute="trailing" constant="8" symbolic="YES" id="Gdd-RG-RBN"/>
+                                <constraint firstItem="LZJ-ta-gci" firstAttribute="centerY" secondItem="6bf-Rg-I63" secondAttribute="centerY" id="Nft-ej-D9K"/>
+                                <constraint firstItem="6bf-Rg-I63" firstAttribute="leading" secondItem="99a-Wf-nax" secondAttribute="trailing" constant="8" symbolic="YES" id="bqc-hc-feI"/>
+                                <constraint firstItem="99a-Wf-nax" firstAttribute="leading" secondItem="DOX-Jh-ggb" secondAttribute="leading" id="fwo-t0-JRV"/>
+                                <constraint firstItem="99a-Wf-nax" firstAttribute="top" secondItem="DOX-Jh-ggb" secondAttribute="top" id="hBY-YY-GCo"/>
+                                <constraint firstAttribute="trailing" secondItem="LZJ-ta-gci" secondAttribute="trailing" id="mN4-RJ-ali"/>
+                                <constraint firstItem="6bf-Rg-I63" firstAttribute="centerY" secondItem="99a-Wf-nax" secondAttribute="centerY" id="pHm-Gy-udI"/>
+                            </constraints>
+                        </customView>
                         <customView translatesAutoresizingMaskIntoConstraints="NO" id="fKC-eM-8Gr" customClass="GraphView" customModule="Hot" customModuleProvider="target">
                             <rect key="frame" x="0.0" y="0.0" width="177" height="100"/>
                             <constraints>
@@ -286,8 +332,10 @@
                         <integer value="1000"/>
                         <integer value="1000"/>
                         <integer value="1000"/>
+                        <integer value="1000"/>
                     </visibilityPriorities>
                     <customSpacing>
+                        <real value="3.4028234663852886e+38"/>
                         <real value="3.4028234663852886e+38"/>
                         <real value="3.4028234663852886e+38"/>
                         <real value="3.4028234663852886e+38"/>
@@ -312,5 +360,6 @@
         <image name="SchedulerTemplate" width="150" height="150"/>
         <image name="SpeedTemplate" width="150" height="150"/>
         <image name="TemperatureTemplate" width="150" height="150"/>
+        <image name="pAccTemplate" width="150" height="150"/>
     </resources>
 </document>

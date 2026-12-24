@@ -28,13 +28,14 @@ public class InfoViewController: NSViewController
 {
     private var timer: Timer?
 
-    @objc public private( set ) dynamic var log                   = ThermalLog()
-    @objc public private( set ) dynamic var schedulerLimit:  Int  = 0
-    @objc public private( set ) dynamic var availableCPUs:   Int  = 0
-    @objc public private( set ) dynamic var speedLimit:      Int  = 0
-    @objc public private( set ) dynamic var temperature:     Int  = 0
-    @objc public private( set ) dynamic var thermalPressure: Int  = 0
-    @objc public private( set ) dynamic var hasSensors:      Bool = false
+    @objc public private( set ) dynamic var log                    = ThermalLog()
+    @objc public private( set ) dynamic var schedulerLimit:  Int   = 0
+    @objc public private( set ) dynamic var availableCPUs:   Int   = 0
+    @objc public private( set ) dynamic var speedLimit:      Int   = 0
+    @objc public private( set ) dynamic var temperature:     Int   = 0
+    @objc public private( set ) dynamic var watts:           Float = 0
+    @objc public private( set ) dynamic var thermalPressure: Int   = 0
+    @objc public private( set ) dynamic var hasSensors:      Bool  = false
 
     public var onUpdate: ( () -> Void )?
 
@@ -136,6 +137,11 @@ public class InfoViewController: NSViewController
         if let n = self.log.temperature?.intValue
         {
             self.temperature = n
+        }
+        
+        if let n = self.log.watts?.floatValue
+        {
+            self.watts = n
         }
 
         if let n = self.log.thermalPressure?.intValue

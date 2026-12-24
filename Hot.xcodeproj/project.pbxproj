@@ -51,6 +51,7 @@
 		05B0DFAA267150F40068FF9B /* TCXCTemplate.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 05B0DFA8267150F40068FF9B /* TCXCTemplate.pdf */; };
 		05BA0BAA26F342DA00AA7BFC /* PressureToString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05BA0BA926F342DA00AA7BFC /* PressureToString.swift */; };
 		05BA0BAD26F347A500AA7BFC /* PressureTemplate.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 05BA0BAC26F347A500AA7BFC /* PressureTemplate.pdf */; };
+		C0C838C130DD9EA000CD42BD /* WattsToString.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0C838C030DD9E9F00CD42BD /* WattsToString.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -193,6 +194,7 @@
 		05B0DFA8267150F40068FF9B /* TCXCTemplate.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = TCXCTemplate.pdf; sourceTree = "<group>"; };
 		05BA0BA926F342DA00AA7BFC /* PressureToString.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PressureToString.swift; sourceTree = "<group>"; };
 		05BA0BAC26F347A500AA7BFC /* PressureTemplate.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = PressureTemplate.pdf; sourceTree = "<group>"; };
+		C0C838C030DD9E9F00CD42BD /* WattsToString.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WattsToString.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -424,6 +426,7 @@
 				055A932825277F990070F771 /* PercentToString.swift */,
 				052FBCA2251EE43B00C4322E /* PreferencesWindowController.swift */,
 				055A932625277F6E0070F771 /* TemperatureToString.swift */,
+				C0C838C030DD9E9F00CD42BD /* WattsToString.swift */,
 				05BA0BA926F342DA00AA7BFC /* PressureToString.swift */,
 				05AA408C251CFA0600106CEA /* ThermalLog.swift */,
 				05AD458729084FEF00A791C8 /* SelectSensorsWindowController.swift */,
@@ -593,6 +596,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C0C838C130DD9EA000CD42BD /* WattsToString.swift in Sources */,
 				055A932525277E9E0070F771 /* IntegerToString.swift in Sources */,
 				055A932725277F6E0070F771 /* TemperatureToString.swift in Sources */,
 				05221E8626700772007246FF /* DictionaryIsEmpty.swift in Sources */,
@@ -699,7 +703,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.xs-labs.Hot";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Hot/Classes/Hot-Bridging-Header.h";
@@ -716,7 +720,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.xs-labs.Hot";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Hot/Classes/Hot-Bridging-Header.h";
