@@ -33,6 +33,14 @@ public class PreferencesWindowController: NSWindowController
             UserDefaults.standard.setValue( self.displayCPUTemperature, forKey: "displayCPUTemperature" )
         }
     }
+    
+    @objc public dynamic var displayPower = UserDefaults.standard.bool( forKey: "displayPower" )
+    {
+        didSet
+        {
+            UserDefaults.standard.setValue( self.displayPower, forKey: "displayPower" )
+        }
+    }
 
     @objc public dynamic var displaySchedulerLimit = UserDefaults.standard.bool( forKey: "displaySchedulerLimit" )
     {

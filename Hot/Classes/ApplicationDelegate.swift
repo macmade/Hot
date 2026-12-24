@@ -47,6 +47,7 @@ class ApplicationDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate
     deinit
     {
         UserDefaults.standard.removeObserver( self, forKeyPath: "displayCPUTemperature" )
+        UserDefaults.standard.removeObserver( self, forKeyPath: "displayPower" )
         UserDefaults.standard.removeObserver( self, forKeyPath: "displaySchedulerLimit" )
         UserDefaults.standard.removeObserver( self, forKeyPath: "colorizeStatusItemText" )
         UserDefaults.standard.removeObserver( self, forKeyPath: "convertToFahrenheit" )
@@ -86,6 +87,7 @@ class ApplicationDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate
         }
 
         UserDefaults.standard.addObserver( self, forKeyPath: "displayCPUTemperature",  options: [], context: nil )
+        UserDefaults.standard.addObserver( self, forKeyPath: "displayPower",           options: [], context: nil )
         UserDefaults.standard.addObserver( self, forKeyPath: "displaySchedulerLimit",  options: [], context: nil )
         UserDefaults.standard.addObserver( self, forKeyPath: "colorizeStatusItemText", options: [], context: nil )
         UserDefaults.standard.addObserver( self, forKeyPath: "convertToFahrenheit",    options: [], context: nil )
@@ -129,6 +131,7 @@ class ApplicationDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate
         if UserDefaults.standard.object( forKey: "LastLaunch" ) == nil
         {
             UserDefaults.standard.setValue( true,     forKey: "automaticallyCheckForUpdates" )
+            UserDefaults.standard.setValue( true,     forKey: "displayPower" )
             UserDefaults.standard.setValue( true,     forKey: "displayCPUTemperature" )
             UserDefaults.standard.setValue( true,     forKey: "displaySchedulerLimit" )
             UserDefaults.standard.setValue( true,     forKey: "colorizeStatusItemText" )
@@ -193,6 +196,7 @@ class ApplicationDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate
         let keyPaths =
             [
                 "displayCPUTemperature",
+                "displayPower",
                 "displaySchedulerLimit",
                 "colorizeStatusItemText",
                 "convertToFahrenheit",
@@ -296,6 +300,18 @@ class ApplicationDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate
             let temp = transformer.transformedValue( n2 ) as? String ?? "--"
             title    = "\( n1 )% \( temp )"
         }
+        else if let n1 = self.infoViewController?.temperature,
+                let n2 = self.infoViewController?.watts,
+                UserDefaults.standard.bool(forKey: "displayCPUTemperature"),
+                UserDefaults.standard.bool(forKey: "displayPower"),
+                n1 > 0,
+                n2 > 0 {
+            
+            let temp = transformer.transformedValue( n1 ) as? String ?? "--"
+            let power = String(format: "%.2fW", n2)
+            
+            title    = "\( temp ) – \( power )"
+        }
         else if let n = self.infoViewController?.speedLimit, n > 0,
                 UserDefaults.standard.bool( forKey: "displaySchedulerLimit" )
         {
@@ -306,6 +322,11 @@ class ApplicationDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate
                 n > 0
         {
             title = transformer.transformedValue( n ) as? String ?? "--"
+        }
+        else if let n = self.infoViewController?.watts,
+                UserDefaults.standard.bool(forKey: "displayPower"),
+                n > 0 {
+            title = String(format: "%.2fW", n)
         }
 
         if title.count == 0

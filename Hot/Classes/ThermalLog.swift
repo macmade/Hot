@@ -33,6 +33,7 @@ public class ThermalLog: NSObject
     @objc public dynamic var speedLimit:      NSNumber?
     @objc public dynamic var temperature:     NSNumber?
     @objc public dynamic var thermalPressure: NSNumber?
+    @objc public dynamic var watts:           NSNumber?
     @objc public dynamic var sensors:         [ String: Double ] = [ : ]
 
     private var refreshing = false
@@ -50,7 +51,18 @@ public class ThermalLog: NSObject
         {
             self.sensorValue( data: $0 )
         }
+        
+        let ioHIDVoltage = IOHID.shared.readVoltageSensors().compactMap
+        {
+            self.sensorValue(data: $0)
+        }
 
+        let ioHIDCurrent = IOHID.shared.readCurrentSensors().compactMap
+        {
+            self.sensorValue(data: $0)
+        }
+
+        
         let smc = SMC.shared.readAllKeys
         {
             $0 >> 24 == 84 // T prefix (four char code)
@@ -60,7 +72,7 @@ public class ThermalLog: NSObject
             self.sensorValue( data: $0 )
         }
 
-        let all = [ ioHID, smc ].flatMap { $0 }.filter
+        let all = [ ioHID, ioHIDVoltage, ioHIDCurrent, smc ].flatMap { $0 }.filter
         {
             $0.1.temperature > 0 && $0.1.temperature < 120
         }
@@ -185,7 +197,9 @@ public class ThermalLog: NSObject
             {
                 self.temperature = NSNumber( value: temp )
             }
-
+            
+            self.watts = NSNumber( value: SMC.shared.readWatts() );
+            
             let pipe            = Pipe()
             let task            = Process()
             task.launchPath     = "/usr/bin/pmset"

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="21507" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25509" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
     <dependencies>
         <deployment identifier="macosx"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="21507"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25509"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -16,17 +16,17 @@
         <window title="Hot Preferences" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" titlebarAppearsTransparent="YES" id="QvC-M9-y7g">
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
-            <rect key="contentRect" x="196" y="240" width="700" height="297"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1710" height="1069"/>
-            <view key="contentView" wantsLayer="YES" id="EiT-Mj-1SZ">
-                <rect key="frame" x="0.0" y="0.0" width="765" height="398"/>
+            <rect key="contentRect" x="196" y="240" width="781" height="439"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2048" height="1122"/>
+            <view key="contentView" wantsLayer="YES" misplaced="YES" id="EiT-Mj-1SZ">
+                <rect key="frame" x="0.0" y="0.0" width="781" height="439"/>
                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                 <subviews>
                     <stackView distribution="fill" orientation="vertical" alignment="leading" spacing="15" horizontalStackHuggingPriority="249.99998474121094" verticalStackHuggingPriority="249.99998474121094" detachesHiddenViews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="BG6-RK-yaR">
-                        <rect key="frame" x="20" y="20" width="339" height="358"/>
+                        <rect key="frame" x="20" y="20" width="339" height="405"/>
                         <subviews>
                             <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="aiX-U8-MD5">
-                                <rect key="frame" x="-2" y="341" width="300" height="18"/>
+                                <rect key="frame" x="0.0" y="389" width="296" height="16"/>
                                 <buttonCell key="cell" type="check" title="Display the CPU temperature in the menu bar" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="g0X-sq-6lh">
                                     <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                     <font key="font" metaFont="system"/>
@@ -35,8 +35,18 @@
                                     <binding destination="-2" name="value" keyPath="self.displayCPUTemperature" id="6xq-av-dp9"/>
                                 </connections>
                             </button>
+                            <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="hxq-Bb-Rwp">
+                                <rect key="frame" x="0.0" y="358" width="276" height="16"/>
+                                <buttonCell key="cell" type="check" title="Display the Battery power in the menu bar" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="v27-Gu-O20">
+                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <binding destination="-2" name="value" keyPath="self.displayPower" id="ecn-qz-UVG"/>
+                                </connections>
+                            </button>
                             <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="228-He-qR8">
-                                <rect key="frame" x="-2" y="310" width="284" height="18"/>
+                                <rect key="frame" x="0.0" y="327" width="280" height="16"/>
                                 <buttonCell key="cell" type="check" title="Display the scheduler limit in the menu bar" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="r2t-uh-2lL">
                                     <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                     <font key="font" metaFont="system"/>
@@ -47,7 +57,7 @@
                                 </connections>
                             </button>
                             <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Rog-WF-H8d">
-                                <rect key="frame" x="-2" y="279" width="59" height="18"/>
+                                <rect key="frame" x="0.0" y="296" width="55" height="16"/>
                                 <buttonCell key="cell" type="check" title="Label" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="YMx-Az-Ken">
                                     <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                     <font key="font" metaFont="system"/>
@@ -58,7 +68,7 @@
                                 </connections>
                             </button>
                             <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="HBx-Rv-VgA">
-                                <rect key="frame" x="-2" y="248" width="341" height="18"/>
+                                <rect key="frame" x="0.0" y="265" width="337" height="16"/>
                                 <buttonCell key="cell" type="check" title="Display temperature in Fahrenheit instead of Celsius" bezelStyle="regularSquare" imagePosition="left" inset="2" id="mpF-Ss-xf7">
                                     <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                     <font key="font" metaFont="system"/>
@@ -68,7 +78,7 @@
                                 </connections>
                             </button>
                             <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="cY4-xR-ECB">
-                                <rect key="frame" x="-2" y="217" width="233" height="18"/>
+                                <rect key="frame" x="0.0" y="234" width="229" height="16"/>
                                 <buttonCell key="cell" type="check" title="Hide the Menu Bar icon if possible" bezelStyle="regularSquare" imagePosition="left" inset="2" id="J5N-yj-bbh">
                                     <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                     <font key="font" metaFont="system"/>
@@ -78,10 +88,10 @@
                                 </connections>
                             </button>
                             <customView translatesAutoresizingMaskIntoConstraints="NO" id="EAB-dh-Hso">
-                                <rect key="frame" x="0.0" y="183" width="339" height="20"/>
+                                <rect key="frame" x="0.0" y="195" width="339" height="24"/>
                                 <subviews>
-                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="PE9-ov-GuC">
-                                        <rect key="frame" x="-2" y="2" width="103" height="16"/>
+                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="PE9-ov-GuC">
+                                        <rect key="frame" x="-2" y="4" width="103" height="16"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Refresh Interval:" id="jUg-ea-DWH">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
@@ -89,10 +99,10 @@
                                         </textFieldCell>
                                     </textField>
                                     <popUpButton verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="zSb-Uw-GGz">
-                                        <rect key="frame" x="104" y="-4" width="108" height="25"/>
+                                        <rect key="frame" x="107" y="0.0" width="117" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="1 second" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" tag="1" imageScaling="proportionallyDown" inset="2" selectedItem="ng7-F6-oFe" id="yyK-BE-xye">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
-                                            <font key="font" metaFont="menu"/>
+                                            <font key="font" metaFont="message"/>
                                             <menu key="menu" id="dJ5-KX-2iP">
                                                 <items>
                                                     <menuItem title="1 second" state="on" tag="1" id="ng7-F6-oFe"/>
@@ -119,18 +129,18 @@
                                 </constraints>
                             </customView>
                             <customView translatesAutoresizingMaskIntoConstraints="NO" id="9tp-fh-UvQ">
-                                <rect key="frame" x="0.0" y="148" width="339" height="20"/>
+                                <rect key="frame" x="0.0" y="156" width="339" height="24"/>
                                 <subviews>
-                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="BeJ-a6-VLL">
-                                        <rect key="frame" x="-2" y="2" width="73" height="16"/>
+                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="BeJ-a6-VLL">
+                                        <rect key="frame" x="-2" y="4" width="73" height="16"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Menu Font:" id="Vln-CX-8fn">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
-                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="9qW-vg-sZL">
-                                        <rect key="frame" x="75" y="2" width="37" height="16"/>
+                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="9qW-vg-sZL">
+                                        <rect key="frame" x="75" y="4" width="37" height="16"/>
                                         <textFieldCell key="cell" lineBreakMode="truncatingMiddle" title="Label" id="2PN-Sf-K6w">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="secondaryLabelColor" catalog="System" colorSpace="catalog"/>
@@ -141,7 +151,7 @@
                                         </connections>
                                     </textField>
                                     <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="T2v-zD-kcg">
-                                        <rect key="frame" x="111" y="-7" width="92" height="32"/>
+                                        <rect key="frame" x="118" y="0.0" width="82" height="24"/>
                                         <buttonCell key="cell" type="push" title="Choose..." bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="qQa-fy-l6D">
                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -151,7 +161,7 @@
                                         </connections>
                                     </button>
                                     <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="nY9-x0-twp">
-                                        <rect key="frame" x="201" y="-7" width="69" height="32"/>
+                                        <rect key="frame" x="212" y="0.0" width="58" height="24"/>
                                         <buttonCell key="cell" type="push" title="Reset" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="EYN-8z-lxs">
                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="system"/>
@@ -175,7 +185,7 @@
                                 </constraints>
                             </customView>
                             <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="LZ9-Qg-JiC">
-                                <rect key="frame" x="-7" y="106" width="144" height="32"/>
+                                <rect key="frame" x="0.0" y="117" width="134" height="24"/>
                                 <buttonCell key="cell" type="push" title="Choose Sensors..." bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="Z8r-qN-bMV">
                                     <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                     <font key="font" metaFont="system"/>
@@ -185,10 +195,10 @@
                                 </connections>
                             </button>
                             <customView translatesAutoresizingMaskIntoConstraints="NO" id="dxG-rH-6k1">
-                                <rect key="frame" x="0.0" y="78" width="339" height="20"/>
+                                <rect key="frame" x="0.0" y="78" width="339" height="24"/>
                                 <subviews>
-                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Wmy-ty-OoB">
-                                        <rect key="frame" x="-2" y="2" width="90" height="16"/>
+                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Wmy-ty-OoB">
+                                        <rect key="frame" x="-2" y="4" width="90" height="16"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Display Mode:" id="hOI-r9-En3">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
@@ -196,10 +206,10 @@
                                         </textFieldCell>
                                     </textField>
                                     <popUpButton verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="qTC-Gr-NIW">
-                                        <rect key="frame" x="91" y="-4" width="89" height="25"/>
+                                        <rect key="frame" x="94" y="0.0" width="97" height="24"/>
                                         <popUpButtonCell key="cell" type="push" title="Highest" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="U4K-aP-QjX" id="z7d-0t-1Xu">
                                             <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
-                                            <font key="font" metaFont="menu"/>
+                                            <font key="font" metaFont="message"/>
                                             <menu key="menu" id="JRc-s1-p7Z">
                                                 <items>
                                                     <menuItem title="Highest" state="on" id="U4K-aP-QjX"/>
@@ -225,7 +235,7 @@
                                 <rect key="frame" x="0.0" y="60" width="317" height="5"/>
                             </box>
                             <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="q1e-VC-3cZ">
-                                <rect key="frame" x="-2" y="30" width="221" height="18"/>
+                                <rect key="frame" x="0.0" y="31" width="217" height="16"/>
                                 <buttonCell key="cell" type="check" title="Automatically check for updates" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="p04-JT-ZCd">
                                     <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                     <font key="font" metaFont="system"/>
@@ -235,7 +245,7 @@
                                 </connections>
                             </button>
                             <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="COq-oL-Uqj">
-                                <rect key="frame" x="-2" y="-1" width="104" height="18"/>
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="16"/>
                                 <buttonCell key="cell" type="check" title="Start at login" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="QeP-eX-Ina">
                                     <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                     <font key="font" metaFont="system"/>
@@ -263,8 +273,10 @@
                             <integer value="1000"/>
                             <integer value="1000"/>
                             <integer value="1000"/>
+                            <integer value="1000"/>
                         </visibilityPriorities>
                         <customSpacing>
+                            <real value="3.4028234663852886e+38"/>
                             <real value="3.4028234663852886e+38"/>
                             <real value="3.4028234663852886e+38"/>
                             <real value="3.4028234663852886e+38"/>
@@ -280,7 +292,7 @@
                         </customSpacing>
                     </stackView>
                     <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="mxk-B1-lA8">
-                        <rect key="frame" x="367" y="20" width="378" height="378"/>
+                        <rect key="frame" x="367" y="20" width="425" height="425"/>
                         <constraints>
                             <constraint firstAttribute="width" secondItem="mxk-B1-lA8" secondAttribute="height" multiplier="1:1" id="1gH-bx-NiI"/>
                         </constraints>
@@ -297,7 +309,7 @@
                     <constraint firstAttribute="bottom" secondItem="mxk-B1-lA8" secondAttribute="bottom" constant="20" symbolic="YES" id="zKM-Ly-4wi"/>
                 </constraints>
             </view>
-            <point key="canvasLocation" x="95" y="278.5"/>
+            <point key="canvasLocation" x="94.5" y="290.5"/>
         </window>
         <userDefaultsController representsSharedInstance="YES" id="PTQ-Ge-YCc"/>
     </objects>
